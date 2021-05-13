@@ -84,7 +84,11 @@ While traditional digital hardware relies on electrical currents, optical comput
 
 === HeavyHash ===
 
-The HeavyHash is performed in three stages: 1. Keccak hash 2. Matrix-vector multiplication 3. Keccak of the result xorred with the hashed input
+The HeavyHash is performed in three stages:
+
+# Keccak hash
+# Matrix-vector multiplication
+# Keccak of the result xorred with the hashed input
 
 Note that the most efficiently matrix-vector multiplication is performed on a photonic miner. However, this linear algebra operation can be performed on any conventional computing hardware (CPU, GPU, etc.), therefore making the HeavyHash compatible with any digital device.
 
