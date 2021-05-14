@@ -259,11 +259,8 @@ PoWx will also be publishing the designs of the current optical miner prototypes
 
 We thank all the members of the Bitcoin community who have already given us feedback over the last several years as well as others in the optical computing community and beyond that have given their input.
 
-== Further Discussion ==
 
-For communication efficiency, we welcome further discussion of this BIP draft in the oBTC community Discord:
 
-https://discord.gg/JvPep78Ysa
 
 [1] M. Dubrovsky et al. Towards Optical Proof of Work, CES conference (2020) https://assets.pubpub.org/xi9h9rps/01581688887859.pdf
 
