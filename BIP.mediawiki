@@ -239,16 +239,6 @@ Although it is out of the scope of this proposal, the authors strongly recommend
 
 A hard fork is not necessarily required for the Bitcoin network to test and eventually implement oPoW. It’s possible to add oPoW as a dual PoW to Bitcoin as a soft fork. Tuning the parameters to ensure that, for example, 99.9% of the security budget would be earned by miners via the SHA256 Hashcash PoW and 0.1% via oPoW would create sufficient incentive for oPoW to be stress-tested and to incentivize the manufacture of dedicated oPoW miners. If this test is successful, the parameters can be tuned continuously over time, e.g. oPoW share doubling at every halving, such that oPoW accounts for some target percentage (up to 100% in a complete SHA256 phase-out).
 
-== Experimental Proof of Concept ==
-
-We published a live experimental network we call oBTC (Bitcoin fork implemented with oPoW) in mid-March via [https://bitcointalk.org/index.php?topic=5324899.0 Bitcoin talk]. As an empirical test of the security of HeavyHash, it’s been running nominally for a long time at around a 20 gh/s hashrate with miners joining all over the world using GPUs and CPUs.
-
-You can find all the relevant information [https://www.powx.org/obtc here] and on PoWx organization [https://github.com/PoWx-Org Github]. To test mine the chain, we encourage you to use the official pool (though there are several others operating as well):
-
-https://pool.obtc.me
-
-In the interest of empirically testing the security of HeavyHash, we invite developers to attempt mining implementations that either completely breaks the security of the algorithm or workaround/obviate the matrix multiplication step in some way, eliminating the need for an optical co-processor.
-
 == Endnotes ==
 
 With significant progress in optical and analog matrix-vector-multiplication chipsets over the last year, we hope to demonstrate commercial low-energy mining on our network in the next 6 months. The current generation of optical matrix processors under development is expected to have 10x better energy consumption per MAC operation than digital implementations, and we expect this to improve by another order of magnitude in future generations.
