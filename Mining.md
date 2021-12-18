@@ -44,3 +44,7 @@ Attach FPGA image
     sudo ./miner -o stratum+tcp://pool.obtc.me:3390 -u YOUR_OPTICAL_BITCOIN_ADDRESS -p . -a heavyhash -D
 
 You can use any other oBTC pool from https://miningpoolstats.stream/opticalbitcoin if you like.
+
+## Reports
+
+Please send your bug reports to dev+obtc[at]powx.org
