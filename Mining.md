@@ -29,7 +29,7 @@ Launch instance from AMI image. Then select `f1.2xlarge` instance type.
 
 ## To mine
 
-Launch the instance (don't forget to download the secret key and the IP address).
+Launch the instance (don't forget to download the secret key) and identify the IP address.
 
 Then connect:
 
