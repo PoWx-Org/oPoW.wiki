@@ -2,7 +2,7 @@
 
 oBTC network is the first network to support optical proof of work (oPoW).
 
-# FPGA mining 
+# FPGA mining (beta)
 
 Download the archive https://drive.google.com/file/d/11PNPkEmnAxyZLA-IXnmE0Jjn4s-EHQ3D/view?usp=sharing.
 
