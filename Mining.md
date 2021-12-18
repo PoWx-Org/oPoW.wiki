@@ -9,7 +9,8 @@ Download the archive https://drive.google.com/file/d/11PNPkEmnAxyZLA-IXnmE0Jjn4s
 Please extract the archives. They contain the miner, the FPGA design for **VU9**, and some .so libraries.
 
 To mine:
-1) Program the FPGA with the .dcp file. If the design does not work for you, we will need the exact part name.
+1) Program the FPGA with the .dcp file. If the design does not work for you, please send us the
+**exact part name** such as `xcvu9p-flgb2104-2-i`.
 2) Run `sudo ./miner -o stratum+tcp://pool.obtc.me:3390 -u <YOUR_OPTICAL_BITCOIN_ADDRESS> -p . -a heavyhash -D` 
 
 You can use any other oBTC pool from https://miningpoolstats.stream/opticalbitcoin if you like.
