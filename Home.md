@@ -1,1 +1,1 @@
-Welcome to the obtc wiki!
+Welcome to the wiki!
