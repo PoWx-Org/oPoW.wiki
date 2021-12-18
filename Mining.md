@@ -3,13 +3,14 @@
 oBTC network is the first network to support optical proof of work (oPoW).
 
 # FPGA mining 
+
 Download the archive https://drive.google.com/file/d/11PNPkEmnAxyZLA-IXnmE0Jjn4s-EHQ3D/view?usp=sharing.
 
-Please extract the archives. They contain the miner, the FPGA design, and some .so libraries.
+Please extract the archives. They contain the miner, the FPGA design for VU9, and some .so libraries.
 
 To mine:
 1) Program the FPGA with the .dcp file. If the design does not work for you, we will need the exact part name.
-2) Run sudo ./miner -o stratum+tcp://pool.obtc.me:3390 -u <YOUR_OPTICAL_BITCOIN_ADDRESS> -p . -a heavyhash -D 
+2) Run `sudo ./miner -o stratum+tcp://pool.obtc.me:3390 -u <YOUR_OPTICAL_BITCOIN_ADDRESS> -p . -a heavyhash -D` 
 
 You can use any other oBTC pool from https://miningpoolstats.stream/opticalbitcoin if you like.
 
@@ -21,25 +22,22 @@ We are working to improve the miner. We have tested it on a Linux machine.
 # FPGA mining (AWS example)
 
 Go to region N.Virginia (us-east-1) or to Oregon.
-
 Find "oBTC Miner FPGA Dec2021" (ami-01ddd9af460b5df7a in us-east-1).
+Launch instance from AMI image. Then select `f1.2xlarge` instance type.
 
-Launch instance from AMI image. Then select `f1.2xlarge` instance type
-
-
-To mine:
+## To mine
 
 Launch the instance (don't forget to download the secret key and the IP address).
 
 Then connect:
 
-ssh -i "SECRETKEY.pem" ec2-user@IP_ADDRESS
+    ssh -i "SECRETKEY.pem" ec2-user@IP_ADDRESS
 
 Attach FPGA image
 
-  sudo fpga-clear-local-image -S 0
-  sudo fpga-load-local-image -S 0 -I agfi-09b1521d93088246c -a 125 -b 343 -c 1
+    sudo fpga-clear-local-image -S 0
+    sudo fpga-load-local-image -S 0 -I agfi-09b1521d93088246c -a 125 -b 343 -c 1
 
-  sudo ./miner -o stratum+tcp://pool.obtc.me:3390 -u YOUR_OPTICAL_BITCOIN_ADDRESS -p . -a heavyhash -D
+    sudo ./miner -o stratum+tcp://pool.obtc.me:3390 -u YOUR_OPTICAL_BITCOIN_ADDRESS -p . -a heavyhash -D
 
 You can use any other oBTC pool from https://miningpoolstats.stream/opticalbitcoin if you like.
