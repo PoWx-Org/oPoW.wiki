@@ -21,6 +21,8 @@ We are working to improve the miner. We have tested it on a Linux machine.
 
 # FPGA mining (AWS example)
 
+**Note that by default you do not have FPGA access. You have to create a ticket to request access.**
+
 Go to region N.Virginia (us-east-1) or to Oregon.
 Find "oBTC Miner FPGA Dec2021" (ami-01ddd9af460b5df7a in us-east-1).
 Launch instance from AMI image. Then select `f1.2xlarge` instance type.
