@@ -5,6 +5,7 @@ oBTC network is the first network to support optical proof of work (oPoW).
 # FPGA mining (beta)
 
 Download the archive https://drive.google.com/file/d/11PNPkEmnAxyZLA-IXnmE0Jjn4s-EHQ3D/view?usp=sharing.
+Here is a [.bit bitstream](https://drive.google.com/file/d/1b_URqsiL7EktsSkrpAOA2EpcIVRsnL1l/view?usp=sharing) for `xcvu9p-flgb2104-2-i`.
 
 Please extract the archives. They contain the miner, the FPGA design for **VU9**, and some .so libraries.
 
